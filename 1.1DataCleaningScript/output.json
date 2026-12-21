@@ -1,0 +1,29 @@
+[
+  {
+    "id": "1",
+    "name": "Alice",
+    "age": "30",
+    "salary": "5000.50",
+    "joined": "2023-01-15",
+    "notes": "",
+    "": ""
+  },
+  {
+    "id": "3",
+    "name": "Carol",
+    "age": "41",
+    "salary": "4500",
+    "joined": "2023-03-05",
+    "notes": "",
+    "": ""
+  },
+  {
+    "id": "6",
+    "name": "Fay",
+    "age": "",
+    "salary": "3900",
+    "joined": "not-a-date",
+    "notes": "",
+    "": ""
+  }
+]

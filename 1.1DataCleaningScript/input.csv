@@ -1,0 +1,9 @@
+id,name,age,salary,joined,notes,
+1,Alice,30,5000.50,2023-01-15,,
+2,Bob,twenty,4000,2023-02-20,,
+3,Carol,41,4500,2023-03-05,,
+2,Bob,twenty,4000,2023-02-20,,
+,,,,,,
+4,Dan,28,abc,2023-04-10,,
+5,Eve,35
+6,Fay,,3900,not-a-date,,
