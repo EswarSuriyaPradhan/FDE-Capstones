@@ -1,7 +1,7 @@
-Row 3: data type mismatch
-Row 5: data type mismatch
+Row 3: invalid number in 'age'
+Row 5: invalid number in 'age'
 Row 6: empty row
-Row 7: data type mismatch
+Row 7: invalid number in 'salary'
 Row 8: wrong number of columns
+Row 9: invalid date in 'joined'
 Column 'notes': empty column
-Column '': empty column
